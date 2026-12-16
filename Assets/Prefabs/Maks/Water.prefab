@@ -320,7 +320,7 @@ MonoBehaviour:
         fsmFloatParams: []
         fsmIntParams:
         - useVariable: 1
-          name: foodOwned
+          name: WaterOwned
           tooltip: 
           showInInspector: 0
           networkSync: 0
