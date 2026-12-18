@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 2049abea9d5c86444966e10ee6c49319
+guid: 2fcf5190f30b7a44db09282e35466684
 ScriptedImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -127,7 +127,7 @@ ScriptedImporter:
     tessellationDetail: 0
     uvTransform: {x: 0, y: 0}
   animatedSpriteImportData:
-  - name: base button
+  - name: QUIT button nautical
     originalName: 
     pivot: {x: 0.5, y: 0}
     alignment: 9
@@ -139,7 +139,7 @@ ScriptedImporter:
       y: 4
       width: 128
       height: 32
-    spriteID: d8bd33909ec4d554ea0f505ad1ea2aa1
+    spriteID: b677ad5569a1b1b4aa604e9a19c06c97
     spriteBone: []
     spriteOutline: []
     vertices: []
@@ -153,17 +153,17 @@ ScriptedImporter:
   asepriteLayers:
   - layerIndex: 0
     uuid:
-      value0: 157621171
+      value0: 1931581188
       value1: 0
       value2: 0
       value3: 0
     guid: 0
-    name: base button
+    name: QUIT button nautical
     layerFlags: 0
     layerType: 0
     blendMode: 0
     cells:
-    - name: base button
+    - name: QUIT button nautical
       frameIndex: 0
       additiveSortOrder: 0
       cellRect:
@@ -171,7 +171,7 @@ ScriptedImporter:
         y: 0
         width: 128
         height: 32
-      spriteId: d8bd33909ec4d554ea0f505ad1ea2aa1
+      spriteId: b677ad5569a1b1b4aa604e9a19c06c97
     linkedCells: []
     tileCells: []
     tileSetIndex: 0
